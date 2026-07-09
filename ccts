@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Launcher CLI cho cc-token-saver. Ví dụ: ccts report | ccts cheap | ccts doctor
+exec node "$HOME/.claude/cc-token-saver/cli.js" "$@"

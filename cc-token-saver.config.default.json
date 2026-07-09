@@ -1,0 +1,6 @@
+{
+  "read":   { "enabled": true, "capLines": 1500, "dedup": true, "allowlist": [] },
+  "bash":   { "enabled": true, "mode": "warn", "capHeadLines": 200 },
+  "budget": { "enabled": true, "warnUSD": 5, "blockUSD": null },
+  "statusline": { "enabled": true }
+}
